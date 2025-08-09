@@ -1,0 +1,10 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next { height: 100%; }
+:root { color-scheme: light; }
+.dark :root { color-scheme: dark; }
+body { @apply bg-gradient-to-b from-blue-100 to-white dark:from-slate-900 dark:to-slate-950; }
+* { scrollbar-width: thin; }
